@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.9](https://github.com/monitoring-forge/mackerel-plugin-linux-netdev/compare/v0.0.8...v0.0.9) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-netdev/pull/49
+
 ## [v0.0.8](https://github.com/monitoring-forge/mackerel-plugin-linux-netdev/compare/v0.0.7...v0.0.8) - 2026-12-29
 
 - ci: bump Songmu/tagpr from 1.21.3 to 1.21.4 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-netdev/pull/35
